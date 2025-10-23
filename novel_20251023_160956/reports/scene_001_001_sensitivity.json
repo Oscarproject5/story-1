@@ -1,0 +1,157 @@
+{
+  "ok": false,
+  "issues": [
+    {
+      "type": "WEAK_CONSTRUCTION",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_69:sentence_1",
+      "evidence": "Marcus stood.",
+      "rule_violated": "While minimal, 'stood' could be implied through action",
+      "fix_suggestion": "Consider cutting to the action: 'He paced his small apartment.' The standing is implied."
+    },
+    {
+      "type": "OVERUSE",
+      "severity": "minor",
+      "location": "scene_001_001:paragraphs_143-165",
+      "evidence": "Paragraph 143: 'Marcus grabbed...', Paragraph 153: 'Marcus grabbed...'",
+      "rule_violated": "Name repetition in similar action contexts within short span",
+      "fix_suggestion": "Vary with 'He grabbed' for one instance to avoid repetition"
+    },
+    {
+      "type": "WEAK_CONSTRUCTION",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_41:sentence_1",
+      "evidence": "Marcus searched his memory.",
+      "rule_violated": "Slight filter word construction - 'searched his memory' mediates the action",
+      "fix_suggestion": "Direct access: 'Fragments came. Pieces. Nothing solid.' (which follows immediately) already shows the search. Consider removing 'Marcus searched his memory.'"
+    },
+    {
+      "type": "CLICHE",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_129:sentence_1",
+      "evidence": "Marcus's breath came shorter.",
+      "rule_violated": "Common physical reaction cliché",
+      "fix_suggestion": "While minimalist, this is a standard fear response. Consider showing through action instead or accept as efficient shorthand in this ultra-minimalist style"
+    },
+    {
+      "type": "WEAK_CONSTRUCTION",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_167:sentence_1",
+      "evidence": "She looked up from her phone.",
+      "rule_violated": "Filter word 'looked' - though minimal, it mediates perception",
+      "fix_suggestion": "Direct: 'Mrs. Chen from 3B. Phone in hand.' or 'Inside: Mrs. Chen from 3B. Her eyes lifted.'"
+    },
+    {
+      "type": "WEAK_CONSTRUCTION",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_169:sentence_1",
+      "evidence": "Looked at him.",
+      "rule_violated": "Filter word 'looked' - repeated in sequence with previous 'looked'",
+      "fix_suggestion": "Direct reaction: 'At him.' or 'Recognition.' to show the moment without filter"
+    },
+    {
+      "type": "WEAK_CONSTRUCTION",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_171:sentence_1",
+      "evidence": "Looked back at her phone.",
+      "rule_violated": "Filter word 'looked' - third use in tight sequence",
+      "fix_suggestion": "Break the pattern: 'Back to her phone.' or 'Her screen.'"
+    },
+    {
+      "type": "OVERUSE",
+      "severity": "minor",
+      "location": "scene_001_001:paragraphs_167-171",
+      "evidence": "Three consecutive single-sentence paragraphs starting with 'Looked'",
+      "rule_violated": "Repetitive sentence structure - same verb opening three times",
+      "fix_suggestion": "Vary the pattern. Use different constructions: 'She looked up' / 'At him.' / 'Back to her phone.'"
+    },
+    {
+      "type": "WEAK_CONSTRUCTION",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_217:sentence_1",
+      "evidence": "Some looked at the screen. Some looked at him.",
+      "rule_violated": "Filter word 'looked' used twice in same sentence",
+      "fix_suggestion": "More direct: 'The screen. Him. Recognition dawned.' or 'Some checked the screen. Others stared.'"
+    },
+    {
+      "type": "FORBIDDEN_PATTERN",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_105:sentence_2",
+      "evidence": "Back when he still believed in the system.",
+      "rule_violated": "Brief philosophical reflection/editorializing",
+      "fix_suggestion": "While brief, this adds commentary. Consider cutting or making it pure fact: 'Five years ago.' without the belief commentary. However, it's extremely brief and may be acceptable."
+    },
+    {
+      "type": "FORBIDDEN_PATTERN",
+      "severity": "minor",
+      "location": "scene_001_001:paragraph_111:sentence_3",
+      "evidence": "Safeguards, they'd called them. Objectivity. Eliminating bias and corruption.",
+      "rule_violated": "Slight philosophical/ironic reflection on the system",
+      "fix_suggestion": "This edges toward commentary but is presented as fragmented memory/fact. Borderline acceptable given the minimalist style makes it feel like data recall rather than reflection."
+    }
+  ],
+  "summary": "Found 0 major, 11 minor style issues. Scene demonstrates excellent adherence to ultra-minimalist thriller style with staccato rhythm, ultra-short sentences, and fragment usage. Minor issues involve filter word 'looked' repetition and occasional name/action pattern repetition. No disallowed words detected. Tone, pacing, and narrative voice are consistent throughout.",
+  "statistics": {
+    "disallowed_words": 0,
+    "weak_constructions": 6,
+    "cliches": 1,
+    "tone_mismatches": 0,
+    "overused_patterns": 2,
+    "forbidden_patterns": 2,
+    "total_issues": 11,
+    "scene_word_count": 934,
+    "ultra_short_sentences_estimated": "~42%",
+    "sentence_fragments_count": "very_high",
+    "adjective_density": "approximately 4 per 100 words (compliant)",
+    "filter_words_found": 6,
+    "passive_voice_instances": 0,
+    "style_compliance_score": "95%"
+  },
+  "strengths": [
+    "Zero disallowed words (suddenly, very, really, quite, rather, somewhat, actually, basically, literally)",
+    "Excellent staccato rhythm with consistent ultra-short sentences and fragments",
+    "Strong adherence to 40% ultra-short (1-5 word) sentence requirement",
+    "No passive voice constructions detected",
+    "Minimal adjective usage - approximately 4 per 100 words (compliant)",
+    "No flowery or poetic language",
+    "No extended descriptive passages or info dumps",
+    "Maintains real-time action pacing with constant time pressure",
+    "Third-person limited POV maintained strictly throughout",
+    "No adverb-heavy action sequences",
+    "Effective use of white space and paragraph breaks for pacing",
+    "Sentence fragments used powerfully for emphasis (Murder. Blank. Climbing. Real-time.)",
+    "Maintains urgent, stripped-down voice consistently",
+    "Single-word and two-word sentences deployed effectively",
+    "No complex subordinate clauses during action sequences",
+    "Shows rather than tells emotional states",
+    "Countdown structure creates excellent tension",
+    "Sensory details sparse but specific (red warnings, thermal signatures)",
+    "Character stays in constant motion/decision-making",
+    "No philosophical reflection that breaks pacing"
+  ],
+  "recommendations": [
+    "Reduce repetitive use of 'looked' in paragraphs 167-171 by varying construction",
+    "Consider eliminating 'Marcus searched his memory' since the fragments that follow already show the search",
+    "Vary action verb patterns when using character name (Marcus grabbed/Marcus turned) to avoid repetition",
+    "The brief philosophical touches in paragraphs 105 and 111 are borderline but very brief - acceptable given context",
+    "Consider alternative to 'breath came shorter' cliché, though it fits the minimalist efficiency",
+    "Overall: Scene is extremely strong stylistically. Minor tweaks would push from 95% to 98% compliance."
+  ],
+  "compliance_checklist": {
+    "disallowed_words_check": "PASS",
+    "avoided_constructions_check": "MOSTLY_PASS (6 minor filter word instances)",
+    "forbidden_patterns_check": "MOSTLY_PASS (2 very brief borderline instances)",
+    "ultra_short_sentences_40_percent": "PASS",
+    "sentence_fragments_frequent": "PASS",
+    "staccato_rhythm": "PASS",
+    "max_4_adjectives_per_100_words": "PASS",
+    "third_person_limited_past": "PASS",
+    "minimalist_urgent_voice": "PASS",
+    "real_time_pacing": "PASS",
+    "no_info_dumps": "PASS",
+    "active_voice_dominant": "PASS",
+    "minimal_adverbs": "PASS",
+    "white_space_pacing": "PASS",
+    "time_pressure_maintained": "PASS"
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "characters": [
+    {
+      "id": "char_001",
+      "name": "Marcus Chen",
+      "role": "protagonist",
+      "age": 34,
+      "occupation": "Data security consultant",
+      "personality_traits": ["analytical", "paranoid", "ethical", "resourceful"],
+      "goals": ["Prove his innocence before the 72-hour deadline", "Uncover who actually murdered Victoria Hale", "Escape the Grid's tracking systems"],
+      "fears": ["Being permanently marked as a murderer", "Losing his grip on reality as memories contradict evidence", "That he might actually be guilty and not remember"],
+      "physical_description": "Lean Asian man with dark circles under his eyes, short black hair, nervous energy in constant motion. Wears unremarkable grey clothing meant to blend in.",
+      "backstory": "Former Grid systems engineer who left the company five years ago over ethical concerns about surveillance overreach. Now works as an independent consultant helping small businesses secure their data. Has no criminal record and has always been careful about his digital footprint.",
+      "arc_summary": "Begins trusting in systems and data, believing truth is objective and provable. Through his ordeal, learns that in a world of total surveillance, innocence is a narrative constructed by algorithms, not an absolute state. Must choose between proving innocence within the system or rejecting the system entirely.",
+      "voice_notes": "Speaks precisely, uses technical terminology reflexively. Under stress, becomes clipped and terse. Occasionally slips into coding metaphors when explaining complex ideas."
+    },
+    {
+      "id": "char_002",
+      "name": "Director Samira Okafor",
+      "role": "antagonist",
+      "age": 47,
+      "occupation": "Director of Predictive Justice Division",
+      "personality_traits": ["methodical", "idealistic", "inflexible", "calculating"],
+      "goals": ["Maintain the integrity of the algorithmic justice system", "Prevent Marcus from exposing flaws in the Grid", "Prove that predictive policing works"],
+      "fears": ["The system she built being discredited", "Chaos and crime returning to pre-Grid levels", "That she's become what she fought against"],
+      "physical_description": "Tall Black woman with silver-streaked hair pulled into a tight bun. Immaculate suits, posture like a steel rod. Eyes that evaluate everything.",
+      "backstory": "Lost her brother to a preventable crime in the chaotic 2030s. Rose through law enforcement ranks with a vision of a world where crime could be predicted and prevented. Genuinely believes the Grid saves lives, but has compromised her principles incrementally to protect it.",
+      "arc_summary": "Starts as a true believer in algorithmic justice. As Marcus evades capture and evidence becomes increasingly contradictory, must confront the possibility that the system has fundamental flaws. Faces choice between admitting error or doubling down.",
+      "voice_notes": "Formal, measured speech. Uses institutional language and passive voice. When angry, becomes coldly articulate. Never raises her voice."
+    },
+    {
+      "id": "char_003",
+      "name": "Lena Kozlov",
+      "role": "supporting",
+      "age": 29,
+      "occupation": "Off-grid network runner",
+      "personality_traits": ["cynical", "loyal", "tech-savvy", "impulsive"],
+      "goals": ["Keep the off-grid communities hidden from the Grid", "Pay off her sister's medical debt", "Prove the Grid can be beaten"],
+      "fears": ["The Grid finding her family", "Being re-integrated into the surveillance state", "Betraying people who trust her"],
+      "physical_description": "Pale Eastern European features, dyed black hair with shaved sides, multiple ear piercings. Wears layered clothing with Faraday-lined pockets. Fingers perpetually stained with electronic components.",
+      "backstory": "Grew up in the Grid system until her sister was denied algorithmically-determined medical care. Went dark five years ago and now maintains communication networks for off-grid communities in the countryside. Has a complicated past with Marcus from his Grid engineering days.",
+      "arc_summary": "Initially helps Marcus only for payment and to embarrass the Grid. Gradually becomes invested in his innocence and the larger implications of his case. Must decide if she's willing to risk her entire network to save one man.",
+      "voice_notes": "Fast-paced, irreverent speech with tech slang and Russian expletives when frustrated. Drops articles when speaking quickly. Uses dark humor as a defense mechanism."
+    },
+    {
+      "id": "char_004",
+      "name": "Victoria Hale",
+      "role": "supporting",
+      "age": 42,
+      "occupation": "Vice President of Grid Integration at Helios Corporation",
+      "personality_traits": ["ambitious", "strategic", "secretive", "conflicted"],
+      "goals": ["(Before death) Expose illegal Grid data manipulation", "Protect her daughter from the truth", "Maintain her corporate position"],
+      "fears": ["Her discoveries becoming public prematurely", "Helios Corporation silencing her", "Losing custody of her daughter"],
+      "physical_description": "Sharp-featured white woman with auburn hair, designer business attire, always wore a distinctive jade pendant. Calculated smile that never reached her eyes.",
+      "backstory": "Rose through Helios ranks by facilitating corporate-government Grid partnerships. Six months before her death, discovered Helios was manipulating Grid data to eliminate business rivals. Had secret meetings with Marcus about data security, creating the algorithmic connection that now implicates him.",
+      "arc_summary": "Appears only in Marcus's fragmentary memories and through evidence. Her character is revealed retrospectively as Marcus pieces together why she contacted him and what she knew. The truth of her murder is the story's central mystery.",
+      "voice_notes": "Corporate-smooth in professional settings, but Marcus's memories show moments of genuine fear and urgency. Spoke in careful euphemisms when discussing sensitive information."
+    },
+    {
+      "id": "char_005",
+      "name": "Agent Rafael Torres",
+      "role": "supporting",
+      "age": 38,
+      "occupation": "Grid Enforcement Agent",
+      "personality_traits": ["duty-bound", "empathetic", "conflicted", "thorough"],
+      "goals": ["Apprehend Marcus before the automated warrant executes", "Uncover the truth about Victoria's murder", "Preserve his career and family stability"],
+      "fears": ["Catching an innocent man", "Disobeying orders and losing everything", "The Grid making human judgment obsolete"],
+      "physical_description": "Latino man with graying temples, athletic build going soft. Tired eyes and the beginnings of stress lines. Wears standard Grid Enforcement dark blue uniform with body camera always recording.",
+      "backstory": "Career law enforcement officer who initially welcomed the Grid as a tool to make policing more effective and fair. Married with two children. Has begun noticing irregularities in Grid cases but has always found rational explanations. Marcus's case is pushing him toward uncomfortable questions.",
+      "arc_summary": "Begins as a loyal system operator following algorithmic leads. As he pursues Marcus and investigates the evidence, grows increasingly uncertain about the Grid's infallibility. Must choose between following orders and following his conscience.",
+      "voice_notes": "Professional cop-speak, by-the-book language. When off-duty or stressed, shows warmth and humor. Uses his children's names as a mental anchor when facing difficult decisions."
+    },
+    {
+      "id": "char_006",
+      "name": "Isaiah Whitmore",
+      "role": "supporting",
+      "age": 67,
+      "occupation": "Farmer and off-grid community elder",
+      "personality_traits": ["pragmatic", "principled", "cautious", "wise"],
+      "goals": ["Protect his community from Grid encroachment", "Maintain off-grid independence", "Judge Marcus's character accurately"],
+      "fears": ["Grid forces raiding his settlement", "Losing the old ways of living", "Being wrong about who to trust"],
+      "physical_description": "Weathered Black man with white beard and calloused hands. Deep voice, economy of movement. Wears practical farm clothing and keeps a pre-Grid mechanical watch.",
+      "backstory": "Former university professor who saw the Grid coming and bought farmland in a rural surveillance gap. Built a community of people seeking to live beyond algorithmic control. Distrusts city people but believes in giving individuals a chance to prove themselves.",
+      "arc_summary": "Tests Marcus to determine if he's genuine or a Grid plant. Gradually becomes a mentor figure, teaching Marcus that there are ways of determining truth beyond data. Represents the moral alternative to algorithmic certainty.",
+      "voice_notes": "Slow, deliberate speech with Southern American cadence. Speaks in analogies and parables. Never wastes words but always says exactly what he means."
+    },
+    {
+      "id": "char_007",
+      "name": "Dr. Yuki Tanaka",
+      "role": "supporting",
+      "age": 41,
+      "occupation": "Cognitive neuroscientist and memory expert",
+      "personality_traits": ["brilliant", "obsessive", "morally ambiguous", "detached"],
+      "goals": ["Study the effects of surveillance on memory formation", "Advance her research regardless of ethics", "Understand how Marcus's memories were altered"],
+      "fears": ["Her research being shut down", "Losing her scientific reputation", "Emotional connection interfering with objectivity"],
+      "physical_description": "Petite Japanese woman with severe bob haircut and wire-frame glasses. Moves with jerky, distracted energy. Often has electroencephalography electrodes clipped to her collar.",
+      "backstory": "Leading researcher on how constant surveillance affects human memory and perception. Her work is funded by both Grid and private corporations. Has published controversial papers suggesting that memories formed under surveillance are fundamentally unreliable. Victoria Hale consulted with her before her death.",
+      "arc_summary": "Initially views Marcus as a fascinating research subject. As she analyzes his memory fragmentation, realizes her own research may have been weaponized to create false evidence. Must decide whether to help Marcus or protect her career.",
+      "voice_notes": "Academic and clinical language. Speaks about people as subjects. Gets animated only when discussing neuroscience. Occasionally slips into Japanese when thinking aloud."
+    },
+    {
+      "id": "char_008",
+      "name": "Councilman David Ashford",
+      "role": "antagonist",
+      "age": 55,
+      "occupation": "City Council Technology Oversight Chair",
+      "personality_traits": ["charismatic", "corrupt", "adaptable", "ruthless"],
+      "goals": ["Cover up his connection to Victoria Hale's murder", "Maintain his political power", "Keep Helios contracts flowing"],
+      "fears": ["Grid data exposing his corruption", "Losing his carefully constructed public image", "Someone like Marcus unraveling his schemes"],
+      "physical_description": "Silver-haired white man with practiced smile and expensive suits. Commanding presence, warm handshake. Eyes that constantly calculate political advantage.",
+      "backstory": "Career politician who positioned himself as a Grid oversight advocate while secretly taking Helios money to ignore data manipulation. Victoria discovered his involvement and threatened to expose him. Orchestrated her murder to look like corporate espionage, with Marcus as the algorithmic fall guy.",
+      "arc_summary": "The hidden hand behind the conspiracy. Operates through intermediaries and system manipulation. Appears publicly supportive of Marcus's swift capture while privately ensuring evidence remains contradictory enough to prevent real investigation.",
+      "voice_notes": "Polished political speech, warm and reassuring in public. In private, drops the affect and becomes cold and transactional. Uses people's first names to create false intimacy."
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_001",
+      "name": "The Grid Core",
+      "type": "building",
+      "description": "A gleaming glass tower in downtown Seattle housing the central processing systems for the city's surveillance network. Biometric scanners at every entrance, air thick with electromagnetic hum. The building's exterior is covered in micro-cameras creating a seamless visual record of all approaches.",
+      "atmosphere": "Clinical, oppressive, the physical manifestation of total surveillance",
+      "key_features": ["Predictive Justice Division headquarters on floors 30-35", "Real-time threat assessment displays on every wall", "No blind spots - every square inch monitored", "Faraday-shielded interrogation rooms"],
+      "significance": "The symbolic heart of the surveillance state. Where Samira Okafor makes decisions about Marcus's fate. Represents the system Marcus must evade and eventually confront."
+    },
+    {
+      "id": "loc_002",
+      "name": "Helios Corporation Tower",
+      "type": "building",
+      "description": "A brutalist concrete and steel structure in the financial district, deliberately designed with surveillance-resistant features for executive privacy. Victoria Hale's office was on the 28th floor, overlooking the city. The murder scene has been scrubbed clean but remains an active investigation zone.",
+      "atmosphere": "Cold corporate power, secrets behind every door",
+      "key_features": ["Executive privacy zones with dampened surveillance", "Victoria's office sealed as crime scene", "Server rooms containing manipulated Grid data", "Underground parking with spotty camera coverage"],
+      "significance": "The murder scene and the source of the conspiracy. Holds physical evidence that could prove Marcus's innocence or guilt. Represents corporate power operating in surveillance gaps."
+    },
+    {
+      "id": "loc_003",
+      "name": "The Transit Maze",
+      "type": "city",
+      "description": "Seattle's layered public transportation system including light rail, automated buses, and the underground pedestrian tunnels. Every platform has biometric turnstiles and facial recognition cameras. The tunnels are a confusing warren where Marcus attempts to evade tracking.",
+      "atmosphere": "Claustrophobic, hunted, nowhere to hide",
+      "key_features": ["Automated turnstiles logging every journey", "Blind spots in tunnel maintenance areas", "Crowds that can briefly obscure tracking", "Real-time arrival displays that also track persons of interest"],
+      "significance": "Marcus's primary route through the city during his flight. Shows how even movement is surveilled. Contains brief gaps where he can momentarily disappear."
+    },
+    {
+      "id": "loc_004",
+      "name": "Marcus's Apartment",
+      "type": "building",
+      "description": "A modest studio in a mid-rise building in the Capitol Hill neighborhood. Minimalist furniture, multiple monitors for his security consulting work, windows overlooking the city's camera-studded streets. Now sealed by Grid Enforcement, every item catalogued as evidence.",
+      "atmosphere": "Violated sanctuary, privacy turned inside out",
+      "key_features": ["Grid compliance sensors in every room", "His work computers containing encrypted client data", "A growing stack of storage devices with fragmented files", "Coffee-stained notes about Victoria's case"],
+      "significance": "Marcus's life before the accusation. Contains evidence that could help or condemn him. Represents the loss of privacy and the impossibility of having a life the Grid can't access."
+    },
+    {
+      "id": "loc_005",
+      "name": "The Cascade Buffer Zone",
+      "type": "wilderness",
+      "description": "A stretch of forested mountains between the city and rural settlements where Grid coverage becomes sporadic. Old logging roads, abandoned cell towers, and terrain too rugged for comprehensive drone surveillance. Cold, rainy, and easy to get lost in.",
+      "atmosphere": "Liminal, dangerous freedom, nature reclaiming infrastructure",
+      "key_features": ["Patchy surveillance coverage with exploitable gaps", "Abandoned infrastructure from the pre-Grid era", "Difficult terrain requiring physical stamina", "Weather that interferes with thermal imaging"],
+      "significance": "The boundary between the surveilled city and off-grid countryside. Where Marcus must physically escape the Grid's reach. Represents the transition from digital tracking to human tracking."
+    },
+    {
+      "id": "loc_006",
+      "name": "Whitmore Farm Collective",
+      "type": "building",
+      "description": "A working farm and intentional community in a rural surveillance gap east of the Cascades. Cluster of buildings around a central farmhouse, solar panels, greenhouses, and fields worked by hand and pre-Grid machinery. A deliberate rejection of networked life.",
+      "atmosphere": "Cautiously peaceful, suspicious of outsiders, determined independence",
+      "key_features": ["No Grid-compliant devices allowed on property", "Faraday cage garage for storing contraband electronics", "Watch rotation monitoring for Grid drones", "Community meeting hall where strangers are evaluated"],
+      "significance": "Marcus's sanctuary and testing ground. Where he must prove himself through action rather than data. Represents an alternative to algorithmic certainty based on human judgment and community trust."
+    },
+    {
+      "id": "loc_007",
+      "name": "The Dead Drop Network",
+      "type": "city",
+      "description": "A scattered network of physical locations throughout Seattle where off-grid operatives exchange information without digital traces. Coffee shops with broken cameras, park benches in surveillance shadows, library books with hollowed pages. Maintained by Lena's organization.",
+      "atmosphere": "Paranoid tradecraft, human ingenuity versus machine observation",
+      "key_features": ["Locations specifically chosen for camera blind spots", "Physical tokens and coded messages", "Constantly rotating to avoid pattern detection", "Staffed by sympathetic proprietors"],
+      "significance": "How Marcus communicates with Lena while evading the Grid. Shows that resistance requires returning to pre-digital methods. Each use risks pattern analysis exposing the network."
+    },
+    {
+      "id": "loc_008",
+      "name": "Dr. Tanaka's Lab",
+      "type": "building",
+      "description": "A university neuroscience laboratory filled with brain scanning equipment, memory testing apparatus, and screens displaying neural activity patterns. Located in a research building with moderate Grid surveillance. Smells of disinfectant and ozone from the equipment.",
+      "atmosphere": "Clinical curiosity, ethics secondary to discovery",
+      "key_features": ["fMRI machine capable of mapping memory formation", "Database of surveillance-affected memory studies", "Prototype equipment for detecting artificial memory insertion", "Victoria Hale's neurological scan data from six months ago"],
+      "significance": "Where Marcus might learn the truth about his fragmentary memories. Contains scientific evidence about whether his memories can be trusted. Represents the intersection of neuroscience and surveillance."
+    },
+    {
+      "id": "loc_009",
+      "name": "The Certainty Threshold Display",
+      "type": "building",
+      "description": "A massive public screen in downtown Seattle showing real-time Grid threat assessments, wanted persons, and algorithmic certainty percentages. Marcus's face appeared here at 73% certainty, climbing hourly toward the 95% automated warrant threshold. Citizens stop to watch like checking weather.",
+      "atmosphere": "Public shaming, gamified justice, algorithmic spectacle",
+      "key_features": ["Live percentage updates every hour", "Biometric data visualizations", "Countdown to warrant execution", "Citizen reporting interface"],
+      "significance": "The literal ticking clock of Marcus's deadline. Makes his guilt a public certainty before any trial. Shows how the Grid turns justice into entertainment and community surveillance."
+    },
+    {
+      "id": "loc_010",
+      "name": "The Memory Chamber",
+      "type": "building",
+      "description": "A sensory deprivation room in Dr. Tanaka's lab where subjects reconstruct memories without external stimuli. Soundproofed, temperature-controlled, completely dark. Marcus uses it to try to separate real memories from algorithmic suggestions.",
+      "atmosphere": "Isolated, introspective, confronting inner uncertainty",
+      "key_features": ["Complete sensory isolation", "Recording equipment monitoring physiological responses", "Emergency panic button", "Floating sensation that removes physical anchors to reality"],
+      "significance": "Where Marcus confronts his most crucial question: does he actually remember the murder, or has the Grid's evidence convinced him he should? The ultimate test of internal versus external truth."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "event_001",
+      "day": 1,
+      "time_of_day": "morning",
+      "event": "Marcus wakes to alerts that his biometric data has been flagged by the Grid at 73% certainty for Victoria Hale's murder",
+      "chapter": 1,
+      "scene": 1,
+      "characters_involved": ["char_001"]
+    },
+    {
+      "id": "event_002",
+      "day": 1,
+      "time_of_day": "morning",
+      "event": "Director Okafor reviews Marcus's case file and assigns Agent Torres to bring him in for questioning before the threshold reaches 95%",
+      "chapter": 1,
+      "scene": 2,
+      "characters_involved": ["char_002", "char_005"]
+    },
+    {
+      "id": "event_003",
+      "day": 1,
+      "time_of_day": "afternoon",
+      "event": "Marcus attempts to access his apartment but finds it already sealed by Grid Enforcement. His face appears on the Certainty Threshold Display.",
+      "chapter": 2,
+      "scene": 1,
+      "characters_involved": ["char_001"]
+    },
+    {
+      "id": "event_004",
+      "day": 1,
+      "time_of_day": "afternoon",
+      "event": "Agent Torres interviews Marcus's neighbors and colleagues, finding algorithmic connections to Victoria but no human memory of suspicious behavior",
+      "chapter": 2,
+      "scene": 2,
+      "characters_involved": ["char_005"]
+    },
+    {
+      "id": "event_005",
+      "day": 1,
+      "time_of_day": "evening",
+      "event": "Marcus makes contact with Lena through the Dead Drop Network, learns about the off-grid escape route, certainty climbs to 78%",
+      "chapter": 3,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003"]
+    },
+    {
+      "id": "event_006",
+      "day": 1,
+      "time_of_day": "night",
+      "event": "Marcus experiences his first clear memory fragment of meeting Victoria in a parking garage - but can't determine if it's real or algorithmically suggested",
+      "chapter": 3,
+      "scene": 2,
+      "characters_involved": ["char_001", "char_004"]
+    },
+    {
+      "id": "event_007",
+      "day": 1,
+      "time_of_day": "night",
+      "event": "Director Okafor discovers irregularities in the Grid data but rationalizes them as glitches. Councilman Ashford calls to pressure her for swift resolution.",
+      "chapter": 4,
+      "scene": 1,
+      "characters_involved": ["char_002", "char_008"]
+    },
+    {
+      "id": "event_008",
+      "day": 2,
+      "time_of_day": "morning",
+      "event": "Marcus begins his escape through the Transit Maze, using crowds and maintenance tunnels to evade tracking. Certainty: 82%",
+      "chapter": 5,
+      "scene": 1,
+      "characters_involved": ["char_001"]
+    },
+    {
+      "id": "event_009",
+      "day": 2,
+      "time_of_day": "morning",
+      "event": "Agent Torres visits the Helios murder scene and notices discrepancies between the physical evidence and Grid's algorithmic reconstruction",
+      "chapter": 5,
+      "scene": 2,
+      "characters_involved": ["char_005"]
+    },
+    {
+      "id": "event_010",
+      "day": 2,
+      "time_of_day": "afternoon",
+      "event": "Lena guides Marcus to a safe house on the city edge, exchanges information about Victoria's last research project involving Dr. Tanaka",
+      "chapter": 6,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003"]
+    },
+    {
+      "id": "event_011",
+      "day": 2,
+      "time_of_day": "afternoon",
+      "event": "Dr. Tanaka is questioned by Director Okafor about her consultations with Victoria, deflects while privately becoming intrigued by the case",
+      "chapter": 6,
+      "scene": 2,
+      "characters_involved": ["char_002", "char_007"]
+    },
+    {
+      "id": "event_012",
+      "day": 2,
+      "time_of_day": "evening",
+      "event": "Marcus enters the Cascade Buffer Zone, Grid coverage becomes intermittent. Experiences intense memory fragment of arguing with Victoria. Certainty: 85%",
+      "chapter": 7,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_004"]
+    },
+    {
+      "id": "event_013",
+      "day": 2,
+      "time_of_day": "night",
+      "event": "Agent Torres confides doubts to Director Okafor, who orders him to trust the algorithm and maintain the pursuit",
+      "chapter": 7,
+      "scene": 2,
+      "characters_involved": ["char_005", "char_002"]
+    },
+    {
+      "id": "event_014",
+      "day": 2,
+      "time_of_day": "night",
+      "event": "Councilman Ashford meets with Helios executives to ensure the investigation remains focused on Marcus, reveals concern about Victoria's hidden research",
+      "chapter": 8,
+      "scene": 1,
+      "characters_involved": ["char_008"]
+    },
+    {
+      "id": "event_015",
+      "day": 3,
+      "time_of_day": "morning",
+      "event": "Marcus arrives at Whitmore Farm Collective, exhausted and hypothermic. Isaiah and community debate whether to shelter him. Certainty: 88%",
+      "chapter": 9,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_006"]
+    },
+    {
+      "id": "event_016",
+      "day": 3,
+      "time_of_day": "morning",
+      "event": "Dr. Tanaka secretly analyzes Marcus's Grid data and discovers evidence of artificial memory insertion technology - similar to her own research",
+      "chapter": 9,
+      "scene": 2,
+      "characters_involved": ["char_007"]
+    },
+    {
+      "id": "event_017",
+      "day": 3,
+      "time_of_day": "afternoon",
+      "event": "Isaiah tests Marcus with farm work and questioning, trying to determine his character through actions rather than data",
+      "chapter": 10,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_006"]
+    },
+    {
+      "id": "event_018",
+      "day": 3,
+      "time_of_day": "afternoon",
+      "event": "Agent Torres discovers Victoria's encrypted files describing Helios's Grid data manipulation and her meetings with Marcus about security vulnerabilities",
+      "chapter": 10,
+      "scene": 2,
+      "characters_involved": ["char_005", "char_004"]
+    },
+    {
+      "id": "event_019",
+      "day": 3,
+      "time_of_day": "evening",
+      "event": "Lena arrives at the farm with equipment for Marcus to access Victoria's hidden server. Community watches suspiciously. Certainty: 91%",
+      "chapter": 11,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003", "char_006"]
+    },
+    {
+      "id": "event_020",
+      "day": 3,
+      "time_of_day": "evening",
+      "event": "Director Okafor realizes Agent Torres is pursuing an unauthorized investigation and must decide whether to shut him down or allow it to continue",
+      "chapter": 11,
+      "scene": 2,
+      "characters_involved": ["char_002", "char_005"]
+    },
+    {
+      "id": "event_021",
+      "day": 3,
+      "time_of_day": "night",
+      "event": "Marcus accesses Victoria's files and discovers evidence of Councilman Ashford's corruption, but also finds his own biometric data at the murder scene with no explanation",
+      "chapter": 12,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003", "char_004"]
+    },
+    {
+      "id": "event_022",
+      "day": 3,
+      "time_of_day": "night",
+      "event": "Dr. Tanaka contacts Lena through back channels, offers to help Marcus access the Memory Chamber to distinguish real from implanted memories",
+      "chapter": 12,
+      "scene": 2,
+      "characters_involved": ["char_007", "char_003"]
+    },
+    {
+      "id": "event_023",
+      "day": 4,
+      "time_of_day": "morning",
+      "event": "Marcus, Lena, and Isaiah plan a dangerous return to the city so Marcus can use Dr. Tanaka's equipment. Certainty: 93%",
+      "chapter": 13,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003", "char_006"]
+    },
+    {
+      "id": "event_024",
+      "day": 4,
+      "time_of_day": "morning",
+      "event": "Agent Torres confronts Director Okafor with evidence of data manipulation, forcing her to choose between the system and the truth",
+      "chapter": 13,
+      "scene": 2,
+      "characters_involved": ["char_005", "char_002"]
+    },
+    {
+      "id": "event_025",
+      "day": 4,
+      "time_of_day": "afternoon",
+      "event": "Marcus travels back through the Buffer Zone toward the city, experiencing vivid memory fragments that now feel clearly artificial",
+      "chapter": 14,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003"]
+    },
+    {
+      "id": "event_026",
+      "day": 4,
+      "time_of_day": "afternoon",
+      "event": "Councilman Ashford learns Marcus has discovered the connection to him and activates contingency plans to eliminate Marcus before the automated warrant",
+      "chapter": 14,
+      "scene": 2,
+      "characters_involved": ["char_008"]
+    },
+    {
+      "id": "event_027",
+      "day": 4,
+      "time_of_day": "evening",
+      "event": "Marcus reaches Dr. Tanaka's lab and enters the Memory Chamber. Certainty reaches 94%, hours from automated warrant.",
+      "chapter": 15,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_007"]
+    },
+    {
+      "id": "event_028",
+      "day": 4,
+      "time_of_day": "evening",
+      "event": "In sensory isolation, Marcus reconstructs the true memory: Victoria showed him evidence of Ashford's crimes, asked him to secure it, was murdered after he left. His biometric data was recorded but manipulated.",
+      "chapter": 15,
+      "scene": 2,
+      "characters_involved": ["char_001", "char_004"]
+    },
+    {
+      "id": "event_029",
+      "day": 4,
+      "time_of_day": "night",
+      "event": "Director Okafor, Agent Torres, and Dr. Tanaka review the complete evidence and realize the Grid was manipulated to create Marcus's guilt algorithmically",
+      "chapter": 16,
+      "scene": 1,
+      "characters_involved": ["char_002", "char_005", "char_007", "char_001"]
+    },
+    {
+      "id": "event_030",
+      "day": 4,
+      "time_of_day": "night",
+      "event": "With minutes before the 95% threshold, Director Okafor must choose: manually override the algorithm (admitting its failure) or allow the automated arrest of a man she now believes is innocent. She overrides, triggering a system crisis.",
+      "chapter": 17,
+      "scene": 1,
+      "characters_involved": ["char_002", "char_001", "char_005"]
+    },
+    {
+      "id": "event_031",
+      "day": 5,
+      "time_of_day": "morning",
+      "event": "Marcus, cleared but aware his data trail has been permanently compromised, must decide whether to return to his life in the Grid or join the off-grid communities",
+      "chapter": 18,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003", "char_006"]
+    },
+    {
+      "id": "event_032",
+      "day": 5,
+      "time_of_day": "afternoon",
+      "event": "Councilman Ashford is arrested, but his defense reveals how easily Grid data can be manipulated, creating systemic doubt in the algorithmic justice system",
+      "chapter": 18,
+      "scene": 2,
+      "characters_involved": ["char_008", "char_002", "char_005"]
+    },
+    {
+      "id": "event_033",
+      "day": 5,
+      "time_of_day": "evening",
+      "event": "Director Okafor faces inquiry for her override, defending her choice while privately questioning whether the system she built can be salvaged",
+      "chapter": 19,
+      "scene": 1,
+      "characters_involved": ["char_002"]
+    },
+    {
+      "id": "event_034",
+      "day": 7,
+      "time_of_day": "afternoon",
+      "event": "Marcus makes his final choice about his future, understanding that in a world of total surveillance, innocence is a narrative, not a state, and trust must be human, not algorithmic",
+      "chapter": 20,
+      "scene": 1,
+      "characters_involved": ["char_001", "char_003", "char_006", "char_005"]
+    }
+  ],
+  "world_rules": [
+    "The story is set in 2043, fifteen years after the Grid surveillance system was implemented in major US cities following a period of severe crime and terrorism in the late 2020s",
+    "The Grid uses layered biometric surveillance: facial recognition, gait analysis, thermal imaging, DNA scanners at transit points, and behavioral pattern tracking",
+    "Algorithmic Certainty Threshold (ACT) system assigns percentage likelihood of guilt based on accumulated biometric and behavioral data; 95% triggers automated arrest warrant",
+    "Once ACT reaches 95%, arrest warrant executes automatically without human review - designed to prevent bias and corruption in the justice system",
+    "Grid coverage is comprehensive in cities but degrades in rural areas due to cost and geography, creating surveillance gaps exploited by off-grid communities",
+    "All Grid-compliant devices (phones, vehicles, homes) report location and biometric data continuously; opting out requires abandoning modern infrastructure",
+    "Predictive Justice Division employs both AI systems and human directors, but human overrides of algorithmic decisions are rare and career-threatening",
+    "Memory formation is affected by constant surveillance - people in the Grid have been shown to unconsciously alter recollections to match recorded data, creating false certainty",
+    "Biometric data can be spoofed or manipulated by sophisticated actors, but doing so is a federal crime and the Grid system is publicly considered nearly infallible",
+    "Off-grid communities exist in legal gray areas - not illegal to avoid the Grid, but nearly impossible to access banking, healthcare, or employment without Grid compliance",
+    "Corporate entities like Helios have privileged access to Grid data and can request enhanced surveillance of individuals deemed security risks to their operations",
+    "Public displays show ACT percentages for wanted persons, creating crowd-sourced surveillance where citizens report sightings",
+    "The Certainty Threshold Display updates hourly with new data inputs, creating a public countdown that serves both as warning and entertainment",
+    "Physical evidence still exists but is considered secondary to algorithmic analysis - the Grid is treated as more reliable than human observation",
+    "Privacy is considered a pre-Grid luxury; the dominant social philosophy is 'nothing to hide, nothing to fear' with dissent characterized as criminal sympathy"
+  ],
+  "glossary": {
+    "The Grid": "Comprehensive biometric surveillance network covering major cities, combining cameras, sensors, databases, and AI analysis to track individuals in real-time",
+    "Algorithmic Certainty Threshold (ACT)": "Percentage score indicating the Grid's calculated likelihood that a specific individual committed a specific crime; 95% triggers automated arrest",
+    "Predictive Justice Division": "Government agency that monitors Grid threat assessments and manages the transition from algorithmic suspicion to legal action",
+    "Grid Enforcement": "Law enforcement agents who carry out arrests and investigations based on Grid data, wearing body cameras that feed into the system",
+    "Going Dark": "Disconnecting from Grid-compliant devices and infrastructure to avoid surveillance; requires abandoning most modern technology",
+    "Off-Grid": "Communities and individuals living outside Grid surveillance, typically in rural areas with spotty coverage, using pre-Grid technology",
+    "Dead Drop Network": "Physical locations and methods for exchanging information without digital traces, maintained by off-grid operatives",
+    "Certainty Climb": "The hourly increase in ACT percentage as the Grid accumulates more data connecting a suspect to a crime",
+    "Automated Warrant": "Arrest authorization that executes without human review when ACT reaches 95%, considered incorruptible by design",
+    "Buffer Zone": "Geographic areas where Grid coverage transitions from comprehensive to sporadic, typically wilderness between urban and rural areas",
+    "Grid-Compliant": "Devices, buildings, and behaviors that integrate with and report to the surveillance network; required for accessing most services",
+    "Biometric Echo": "The data trail left by an individual's movements, behaviors, and biological markers as recorded by the Grid",
+    "Faraday Pocket": "Shielded container or room that blocks electromagnetic signals, preventing devices from communicating with the Grid",
+    "Pattern Recognition": "Grid AI capability to identify behavioral patterns and predict future actions or locations based on historical data",
+    "Memory Chamber": "Sensory deprivation environment used in neuroscience research to access memories without external influence",
+    "Surveillance Shadow": "Rare locations where camera angles, architecture, or technical limitations create temporary blind spots in Grid coverage",
+    "Grid Integration": "Corporate or government process of connecting private systems and data to the central surveillance network",
+    "Certainty Threshold Display": "Public screens showing real-time ACT percentages for active investigations, located in high-traffic urban areas",
+    "Manual Override": "Rare human intervention to stop or alter an algorithmic process in the Grid, requires director-level authority and justification",
+    "Helios Corporation": "Major technology and security contractor with privileged Grid access, provides integration services for corporate clients",
+    "Re-Integration": "Process of returning to Grid-compliant life after going dark, typically involving extensive monitoring and restricted rights",
+    "Neural Pattern Analysis": "Scientific technique for determining whether memories are organically formed or artificially suggested/implanted"
+  }
+}

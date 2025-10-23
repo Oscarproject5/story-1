@@ -1,0 +1,326 @@
+{
+  "style_metadata": {
+    "source_title": "Thriller Example - On the Run",
+    "analyzed_word_count": 85,
+    "genre": "Thriller, Suspense, Near-Future",
+    "analysis_date": "2025-10-23",
+    "confidence_level": "low_to_moderate",
+    "notes": "Very short sample (85 words) limits statistical confidence. Patterns identified are strong but may not represent full stylistic range."
+  },
+
+  "narrative_structure": {
+    "pov": "third_person_limited",
+    "pov_consistency": "strict",
+    "pov_depth": "close_limited_immediate_experience",
+    "tense": "past",
+    "tense_consistency": "high",
+    "voice_characteristics": {
+      "register": "minimalist_urgent",
+      "tone": ["tense", "urgent", "stripped_down", "visceral"],
+      "personality": "immediate_present_focused_survivor",
+      "formality": "very_low"
+    }
+  },
+
+  "sentence_patterns": {
+    "length_distribution": {
+      "ultra_short_1_5_words": 40,
+      "short_6_15_words": 35,
+      "medium_16_25_words": 20,
+      "long_26_40_words": 5,
+      "very_long_41_plus": 0
+    },
+    "complexity": {
+      "simple_sentences": 70,
+      "compound_complex": 30,
+      "fragments_allowed": true,
+      "fragment_frequency": "very_high",
+      "fragment_usage": "emphasis_tension_and_urgency"
+    },
+    "opening_patterns": {
+      "character_name_pronoun": 25,
+      "action_verbs": 25,
+      "dialogue": 0,
+      "time_place": 15,
+      "sensory_detail": 10,
+      "other": 25
+    },
+    "rhythm_techniques": {
+      "repetition_for_emphasis": false,
+      "parallel_structure": false,
+      "staccato_rhythm": "constant_throughout",
+      "sentence_variety_pattern": "ultra_short_fragment_medium_fragment"
+    }
+  },
+
+  "paragraph_architecture": {
+    "action_paragraphs": "1-2 sentences",
+    "dialogue_paragraphs": "not_present_in_sample",
+    "descriptive_paragraphs": "1-3 sentences",
+    "transition_paragraphs": "single_fragment",
+    "average_paragraph_length": 28,
+    "single_sentence_paragraph_frequency": "very_high",
+    "white_space_preference": "frequent_breaks_for_pacing"
+  },
+
+  "dialogue_style": {
+    "attribution": {
+      "style": "not_present_in_sample",
+      "tag_placement": "unknown",
+      "said_bookisms": "unknown"
+    },
+    "punctuation": {
+      "ellipses_usage": "present_for_counting_hesitation",
+      "em_dash_usage": "unknown",
+      "exclamation_frequency": "unknown",
+      "question_frequency": "unknown"
+    },
+    "voice_differentiation": "unknown",
+    "dialect_representation": "none",
+    "profanity": {
+      "level": "none_in_sample",
+      "censorship_style": "unknown"
+    },
+    "dialogue_to_narration_ratio": 0,
+    "exchange_style": "not_applicable",
+    "speech_realism": "unknown"
+  },
+
+  "description_imagery": {
+    "sensory_balance": {
+      "visual": 80,
+      "auditory": 5,
+      "tactile": 5,
+      "olfactory": 5,
+      "gustatory": 5
+    },
+    "density": "extremely_sparse_minimalist",
+    "imagery_style": {
+      "concrete_vs_metaphorical": "concrete_only",
+      "simile_frequency": "none",
+      "metaphor_frequency": "none",
+      "comparison_types": []
+    },
+    "show_vs_tell": {
+      "showing": 90,
+      "telling": 10
+    }
+  },
+
+  "language_patterns": {
+    "vocabulary_level": "simple_accessible_monosyllabic",
+    "active_voice_percentage": 95,
+    "adjective_density_per_100_words": 4,
+    "adverb_density_per_100_words": 2,
+    "disallowed_words": [
+      "suddenly",
+      "very",
+      "really",
+      "quite",
+      "rather",
+      "somewhat",
+      "actually",
+      "basically",
+      "literally"
+    ],
+    "avoided_constructions": [
+      "he saw that",
+      "he noticed",
+      "he felt that",
+      "it seemed",
+      "he thought that",
+      "long descriptive phrases",
+      "subordinate clauses",
+      "complex sentence structures"
+    ],
+    "signature_phrases": [
+      "Single word sentences for emphasis",
+      "Numbered countdowns for tension",
+      "Sentence fragments as complete thoughts"
+    ]
+  },
+
+  "pacing_tension": {
+    "scene_opening_style": "minimal_context_immediate_stakes",
+    "tension_techniques": {
+      "short_sentences_during_action": true,
+      "time_pressure": "extreme_constant",
+      "stakes_escalation": "rapid_immediate",
+      "false_victory_frequency": "unknown_sample_too_short"
+    },
+    "time_handling": {
+      "real_time_action": "very_high",
+      "summary_usage": "minimal_one_line_backstory",
+      "flashback_frequency": "none",
+      "flashback_style": "not_applicable"
+    }
+  },
+
+  "formatting_typography": {
+    "italics_usage": ["not_present_in_sample"],
+    "bold_usage": "none",
+    "caps_usage": [],
+    "caps_frequency": "none",
+    "section_breaks": {
+      "marker": "none_in_sample",
+      "frequency": "unknown"
+    },
+    "chapter_structure": {
+      "numbering": "unknown",
+      "title_style": "unknown"
+    },
+    "special_elements": {
+      "system_messages": false,
+      "stat_blocks": false,
+      "letters_documents": false,
+      "numbered_countdowns": true
+    }
+  },
+
+  "genre_specific": {
+    "thriller_elements": {
+      "chase_urgency": true,
+      "time_pressure": "extreme",
+      "sensory_hyperawareness": "visual_lights_colors",
+      "paranoia_surveillance": true
+    },
+    "world_building_style": "implicit_minimal_context",
+    "info_dump_avoidance": "complete_avoidance",
+    "action_scene_frequency": "constant_sample_is_pure_action"
+  },
+
+  "cultural_linguistic": {
+    "honorifics": {
+      "present": false,
+      "style": "none",
+      "explanation_style": "none"
+    },
+    "untranslated_terms": [],
+    "name_order": "western",
+    "currency": {
+      "primary": "unknown",
+      "conversion_notes": "none"
+    },
+    "cultural_references": "contemporary_american_implied"
+  },
+
+  "quality_targets": {
+    "chapter_length_words": "1500-2500",
+    "scene_length_words": "500-1000",
+    "dialogue_percentage_min": 10,
+    "dialogue_percentage_max": 30,
+    "action_to_reflection_ratio": "4:1",
+    "average_sentence_length_words": "8-12",
+    "fragment_frequency_per_paragraph": "1-3"
+  },
+
+  "distinctive_patterns": {
+    "chapter_ending_style": "unknown_likely_cliffhanger",
+    "chapter_closing_marker": "unknown",
+    "death_scene_style": "unknown",
+    "violence_level": "unknown_likely_intense_but_clinical",
+    "emotional_processing": "through_action_not_introspection",
+    "humor_style": "none_dead_serious",
+    "hope_vs_despair": "survival_focused_no_time_for_philosophy",
+    "hallmark_techniques": [
+      "Single word sentences as complete paragraphs",
+      "Numbered countdowns for escalating tension",
+      "Sentence fragments treated as full statements",
+      "Color-coded danger (blue/red lights)",
+      "Staccato rhythm that mirrors heartbeat/panic",
+      "Ultra-minimal scene setting (one adjective: dark)",
+      "Approval of circumstances as internal thought (Good.)",
+      "Imperative verbs as standalone commands (Run.)"
+    ]
+  },
+
+  "writing_samples": [
+    {
+      "category": "ultra_short_affirmation",
+      "example": "Good."
+    },
+    {
+      "category": "minimal_scene_setting",
+      "example": "The night was dark."
+    },
+    {
+      "category": "backstory_compression",
+      "example": "After many days and nights of being on the run this was the big break."
+    },
+    {
+      "category": "action_simplification",
+      "example": "All he had to do was cross the road and go into the woods."
+    },
+    {
+      "category": "tension_countdown",
+      "example": "1. 2… a light flashes in his direction."
+    },
+    {
+      "category": "imperative_fragment",
+      "example": "Run."
+    },
+    {
+      "category": "stakes_declaration",
+      "example": "Its now or never."
+    },
+    {
+      "category": "sensory_threat_cataloging",
+      "example": "Blue, red, bright lights."
+    },
+    {
+      "category": "paragraph_rhythm_example",
+      "example": "The night was dark. Good."
+    },
+    {
+      "category": "escalation_through_interruption",
+      "example": "1. 2… a light flashes in his direction. Run."
+    },
+    {
+      "category": "color_as_danger_signal",
+      "example": "Blue, red, bright lights."
+    },
+    {
+      "category": "fragment_cluster_for_panic",
+      "example": "Run. Its now or never. Blue, red, bright lights."
+    }
+  ],
+
+  "replication_instructions": {
+    "core_principles": [
+      "Every sentence should be necessary, stripped of ornamentation",
+      "Default to simple subject-verb-object construction",
+      "Use fragments liberally for emphasis and tension",
+      "Single-word sentences are valid and powerful",
+      "No sentence should exceed 20 words during action",
+      "White space is a tool for pacing - use frequent paragraph breaks",
+      "Sensory details should be sparse but specific (colors, not descriptions)",
+      "Avoid all filter words (saw, heard, felt, noticed)",
+      "Eliminate adverbs almost entirely",
+      "Adjectives should be rare and functional, not decorative"
+    ],
+    "rhythm_creation": [
+      "Vary between 1-5 word sentences and 10-15 word sentences",
+      "Create urgency through incomplete thoughts",
+      "Use periods like heartbeats - short, insistent, rapid",
+      "Build to action with countdown or list-like structure",
+      "Fragment thoughts mid-sentence with periods, not commas"
+    ],
+    "tension_maintenance": [
+      "Keep protagonist in constant motion or decision-making",
+      "External threats should be sensory (lights, sounds) not explained",
+      "Internal monologue should be fragmented, not complete thoughts",
+      "Time pressure should be implicit in sentence rhythm",
+      "Never relax tension with exposition or explanation"
+    ],
+    "forbidden_patterns": [
+      "Flowery or poetic language",
+      "Extended descriptive passages",
+      "Philosophical reflection",
+      "Complex subordinate clauses",
+      "Passive voice constructions",
+      "Adverb-heavy action (ran quickly -> Run.)",
+      "Filter words between character and action",
+      "Explanatory dialogue or internal monologue"
+    ]
+  }
+}
